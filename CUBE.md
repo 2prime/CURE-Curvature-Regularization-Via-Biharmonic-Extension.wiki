@@ -1,0 +1,4 @@
+ CUBE: Curvature Regularization Via Weighted Nonlocal BiHarmonic For Image Processing
+![](https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/CUBELOGO.png)
+
+Nonlocal methods have achieved great results in image processing. Following the low dimension assumption for natural images and datasets, we further introduced a higher order regularization term CUBE(<b>CU</b>rvature regularization via <b>B</b>iharmonic <b>E</b>xtension) to regularize the curvature of the manifold. The key step of CUBE is solving a biharmonic equation on a manifold. Like WNLL, we also introduced a weighted version of CUBE. The numerical results of (weighted) CUBE for in-painting and semi-supervised learning showed significant performance boost than previous LDMM and WNLL methods.
