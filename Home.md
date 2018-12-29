@@ -1,0 +1,2 @@
+Welcome to the CUBE: Curvature Regularization Via Weighted Nonlocal BiHarmonic For Image Processing wiki!
+![](https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/CUBELOGO.png)
