@@ -21,3 +21,7 @@ Coming Soon
 ![](https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/Fig/bar1.png)
 ![](https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/Fig/barWNLL.png)
 ![](https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/Fig/barCUBE.png)
+
+### Semi-supervised learning
+
+![](https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/Fig/average.png)
