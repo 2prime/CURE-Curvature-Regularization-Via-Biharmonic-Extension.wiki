@@ -16,7 +16,7 @@ Coming Soon
 
 ![](https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/Inpainting/SSIM.png)
 
-(Ground Turth, W-CUBE:28.56dB, WNLL:27.78dB)
+(Ground Turth, WNLL:27.78dB, W-CUBE:28.56dB)
 
 ![](https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/Fig/bar1.png)
 ![](https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/Fig/barWNLL.png)
