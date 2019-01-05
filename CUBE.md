@@ -10,4 +10,14 @@ CUBE is a Nonlocal patch based image processing methods. CUBE(<b>CU</b>rvature r
 
 Coming Soon
 
-### Result
+### Result On Set 12
+#### Image Inpainting
+![](https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/Inpainting/PSNR.png)
+
+![](https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/Inpainting/SSIM.png)
+
+(Ground Turth, W-CUBE:28.56dB, WNLL:27.78dB)
+
+![](https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/Fig/bar1.png)
+![](https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/Fig/barWNLL.png)
+![](https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/Fig/barCUBE.png)
