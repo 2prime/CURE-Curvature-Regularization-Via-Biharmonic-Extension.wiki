@@ -1,4 +1,4 @@
-# <img src="https://github.com/2prime/CUBE-Curvature-Regularization-Via-Biharmonic-Extension/blob/master/CUBELOGO.png" width = "160" height = "100"  /> CUBE: 
+#  CURE: 
 ## Curvature Regularization Via Weighted Nonlocal BiHarmonic For Image Processing
 
 
